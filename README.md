@@ -2,10 +2,9 @@
 
 **Саундборд для игр и голосовых чатов.** Соберите звуки в библиотеке и запускайте их одной клавишей, даже когда окно свёрнуто.
 
-<a href="https://github.com/TreFSkyPuL/BakinPad-releases/releases/download/v1.0.0/BakinPad-Setup-1.0.0.exe"><img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/download.png" width="239" height="45" alt="Скачать BakinPad для Windows x64"></a>
-<a href="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/editor.png"><img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/screenshots.png" width="186" height="45" alt="Открыть скриншот редактора"></a>
+<p><a href="https://github.com/TreFSkyPuL/BakinPad-releases/releases/download/v1.0.0/BakinPad-Setup-1.0.0.exe"><img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/d97d92ae67d655660d4581bf887a3309c11eb670/media/1.0.0/download.png" width="239" height="45" alt="Скачать BakinPad для Windows x64"></a> &nbsp; <a href="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/d97d92ae67d655660d4581bf887a3309c11eb670/media/1.0.0/editor.png"><img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/d97d92ae67d655660d4581bf887a3309c11eb670/media/1.0.0/screenshots.png" width="186" height="45" alt="Открыть скриншот редактора"></a></p>
 
-<img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/library.png" width="900" alt="Библиотека BakinPad с колонкой горячих клавиш F6, F7 и F8">
+<img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/d97d92ae67d655660d4581bf887a3309c11eb670/media/1.0.0/library.png" width="900" alt="Библиотека BakinPad с колонкой горячих клавиш F6, F7 и F8">
 
 ### Звук под рукой
 
@@ -13,7 +12,7 @@
 - **Горячие клавиши.** Назначьте сочетания для запуска на фоне. В открытом списке стрелки выбирают звук, Enter запускает его.
 - **Редактор.** Обрезайте фрагменты, меняйте скорость и громкость, слушайте результат перед сохранением. Поддерживаются запись и экспорт в WAV.
 
-<img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/editor.png" width="900" alt="Редактор BakinPad с волновой формой, обрезкой и настройкой скорости">
+<img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/d97d92ae67d655660d4581bf887a3309c11eb670/media/1.0.0/editor.png" width="900" alt="Редактор BakinPad с волновой формой, обрезкой и настройкой скорости">
 
 <details>
 <summary><strong>Как начать</strong></summary>
