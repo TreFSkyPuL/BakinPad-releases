@@ -1,25 +1,31 @@
-# BakinPad
+# BakinPad — Убийца SoundPad
 
-![BakinPad — Убийца SoundPad](cover.png)
+**Саундборд для игр и голосовых чатов.** Соберите звуки в библиотеке и запускайте их одной клавишей, даже когда окно свёрнуто.
 
-**Убийца SoundPad.** Саундборд для Windows с глобальными биндами, редактором звуков и поиском по Uwupad.
+<a href="https://github.com/TreFSkyPuL/BakinPad-releases/releases/download/v1.0.0/BakinPad-Setup-1.0.0.exe"><img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/download.png" width="239" height="45" alt="Скачать BakinPad для Windows x64"></a>
+<a href="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/editor.png"><img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/screenshots.png" width="186" height="45" alt="Открыть скриншот редактора"></a>
 
-[Скачать BakinPad для Windows x64](https://github.com/TreFSkyPuL/BakinPad-releases/releases/latest)
+<img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/library.png" width="900" alt="Библиотека BakinPad с колонкой горячих клавиш F6, F7 и F8">
 
-## Что умеет
+### Звук под рукой
 
-- Импортирует локальные звуки и добавляет клипы из Uwupad прямо в библиотеку.
-- Запускает звуки по глобальным сочетаниям, даже когда окно свёрнуто.
-- Обрезает фрагменты, меняет скорость и громкость, экспортирует WAV.
-- Записывает микрофон или системный звук. Для голосового чата выводит звуки через виртуальный кабель.
-- Хранит библиотеку на компьютере. При поиске на Uwupad поисковый запрос отправляется на этот сервис.
+- **Библиотека.** Импортируйте свои файлы или добавляйте звуки из каталога Uwupad прямо в приложении. Избранное, коллекции и поиск помогают быстро найти нужное.
+- **Горячие клавиши.** Назначьте сочетания для запуска на фоне. В открытом списке стрелки выбирают звук, Enter запускает его.
+- **Редактор.** Обрезайте фрагменты, меняйте скорость и громкость, слушайте результат перед сохранением. Поддерживаются запись и экспорт в WAV.
 
-Перед обновлением завершите открытый Pulsepad или BakinPad через «Выход» в системном трее. Библиотека и настройки сохранятся.
+<img src="https://raw.githubusercontent.com/TreFSkyPuL/BakinPad-releases/refs/heads/main/media/1.0.0/editor.png" width="900" alt="Редактор BakinPad с волновой формой, обрезкой и настройкой скорости">
 
-## Голосовой чат
+<details>
+<summary><strong>Как начать</strong></summary>
 
-В комплект входит базовый VB-CABLE от [VB-Audio](https://vb-cable.com/). Это donationware. [Поддержать разработчика и посмотреть условия](https://vb-audio.com/Services/licensing.htm).
+1. Скачайте установщик для Windows x64.
+2. Откройте BakinPad и добавьте аудиофайл или выберите звук в Uwupad.
+3. Выделите звук и откройте его параметры, чтобы назначить клавишу.
 
-При первой установке драйвера Windows может запросить права администратора и перезагрузку. Подключение микрофона включается в настройках BakinPad.
+Перед обновлением завершите запущенный BakinPad или Pulsepad через «Выход» в системном трее.
 
-**Платформа:** Windows x64. **Версия:** 1.0.0.
+</details>
+
+---
+
+<sub>Для голосового чата в установщик входит базовый <a href="https://vb-cable.com/">VB-CABLE от VB-Audio</a>, распространяемый как donationware. <a href="https://vb-audio.com/Services/licensing.htm">Условия и поддержка автора</a>. Первая установка драйвера может потребовать подтверждения Windows и перезагрузки. Подключение микрофона включается в настройках BakinPad.</sub>
